@@ -176,7 +176,7 @@ classical-tagger/
 - **[Metadata Sources](docs/development/metadata-sources.md)** - Reference for supported sites
 - **[Adding Scrapers](docs/development/adding-scrapers.md)** - How to add new metadata sources
 - **[Testing Guide](docs/development/testing-guide.md)** - Test patterns and fixtures
-- **[TODO](docs/project/TODO.md)** - Future plans and priorities
+- **[TODO](TODO.md)** - Future plans and priorities
 
 ## Requirements
 

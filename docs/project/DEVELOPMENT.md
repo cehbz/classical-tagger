@@ -526,7 +526,7 @@ See [Adding Scrapers Guide](docs/development/adding-scrapers.md) for detailed st
 
 ### Project-Specific
 - [Architecture](ARCHITECTURE.md)
-- [TODO](TODO.md)
+- [TODO](../../TODO.md)
 - [Metadata Sources](../development/metadata-sources.md)
 
 ## License
