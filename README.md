@@ -74,7 +74,7 @@ validate --dir ./my-album
 
 **Key Features:**
 - Filename format validation
-- Tag completeness checking
+- Tag completeness checking, record label and recording date included
 - Classical music-specific rules
 - Multi-disc support
 - Detailed error reports
@@ -105,6 +105,7 @@ tag --metadata album.json --dir ./source --output ./tagged
 ```
 
 **Key Features:**
+- Writes FLAC Vorbis comments
 - Non-destructive (originals untouched)
 - Validates before applying
 - Multi-disc directory structure
